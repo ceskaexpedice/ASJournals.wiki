@@ -53,6 +53,7 @@ Tady lze najit nasledujici soubory:
 
 Zde lze vytvorit, menit a odstranit aktivne casopisy.
 
+![](https://github.com/ceskaexpedice/K5Journals/blob/master/wiki/admin_journal.png)
 
 ## Editace vydavatelu.  
 
