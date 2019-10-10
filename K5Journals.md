@@ -7,7 +7,7 @@ Aplikace je konfigurovana aby bezela jako ROOT webapp v tomcatu. Muzeme to dosah
 
 
 Je potreba instalovat solr (http://lucene.apache.org/solr/), min verze 6.5.0  
-Kopirovat obsah adresari https://github.com/incad/K5Journals/tree/master/solr do solr_home adresari 
+Kopirovat obsah adresari https://github.com/ceskaexpedice/K5Journals/tree/master/solr do solr_home adresari 
 
 ## Konfigurace
 Konfigurace aplikace se nachazi v adresari ~/.k5journals.  
