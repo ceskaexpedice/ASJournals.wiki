@@ -46,7 +46,7 @@ Tady lze najit nasledujici soubory:
 ### Journal
   Pokud se nachazite v urcitem casopisu, sekce administrace dovoluje editovat urcitou skupinou stranek. Take lze zobrazit/schovavat polozky v rozhrani.   
   Pomoci tlacitka "pridat uuid" lze pridat novy rocnik. To spusti proces indexace danneho rocniku z Krameria.   
-
+![](https://github.com/ceskaexpedice/K5Journals/blob/master/wiki/admin.png)
 
 
 ## Administrace seznamu casopisu.
@@ -58,4 +58,6 @@ Zde lze vytvorit, menit a odstranit aktivne casopisy.
 ## Editace vydavatelu.  
 
 Zde lze vytvorit, menit a odstranit seznam vydavatelu.
+![](https://github.com/ceskaexpedice/K5Journals/blob/master/wiki/admin_editors.png)
+
  
