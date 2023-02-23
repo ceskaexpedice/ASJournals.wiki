@@ -106,7 +106,8 @@ Zde jsou umístěny následující soubory:
 
 ### Journal
   Pokud se nacházíte v určitém časopisu, sekce administrace dovoluje editovat určitou skupinou stránek. Také lze zobrazit/schovat položky v rozhraní.   
-  Pomocí tlačítka "přidat uuid" lze přidat nový ročník. Tato akce spustí proces indexace daného ročníku z Kraméria.   
+  Pomocí tlačítka "přidat uuid" lze přidat nový ročník. Tato akce spustí proces indexace daného ročníku z Kraméria.
+ 
 ![](https://github.com/ceskaexpedice/K5Journals/blob/master/wiki/admin.png)
 
 
