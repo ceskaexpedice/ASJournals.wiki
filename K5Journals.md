@@ -8,7 +8,7 @@ Aplikace je nakonfigurována tak, aby běžela jako ROOT webapp v tomcatu. Nasaz
    - stopneme tomcat, zkopírujeme soubor ROOT.war do adresáře webapps, smažeme adresář webapps/ROOT a nastartujeme znovu tomcat. Soubor ROOT.war se automaticky rozbalí a vytvoří adresář webapps/ROOT
 
 ### Nodejs
-Aplikace je podavaná jako "jednostránková" javascriptová aplikace. Vyhledávací portály, jako  např. Google, nejsou schopné indexovat správně tyto typy stránek. Proto je nutné, aby aplikace podávala již predrenderované stránky. Pomocí knihovny Angular Universal, bežícím pod nodejs toho dosáhneme.   
+Aplikace je podavaná jako "jednostránková" javascriptová aplikace. Vyhledávací portály, jako  např. Google, nejsou schopné indexovat správně tyto typy stránek. Proto je nutné, aby aplikace podávala již predrenderované stránky. Pomocí knihovny Angular Universal, bežícím pod nodejs, toho dosáhneme.   
 Vyzkoušena verze v10.19.0.
 Node proces se spustí z adresáře, kde je instalována tomcatová aplikace. Příklad konfigurace service pro nodejs:
 
@@ -29,12 +29,12 @@ Node proces se spustí z adresáře, kde je instalována tomcatová aplikace. P�
       [Install]
       WantedBy=multi-user.target
 
-Timto prikazem nodejs budu bezet pod portem 4000. 
+Spuštěním tohoto příkazu bude nodejs bežet pod portem 4000. 
 
-Nasledne, muzeme konfigurovat apache pro port 4000. Napr:
+Konfigurace Apache Virtual Host pro port 80 vypadá např. takto:
 
       <VirtualHost *:80>
-            ServerAdmin petr.kudela@inovatika.cz
+            ServerAdmin email@email.cz
             ServerName k7journals.inovatika.dev
             ServerAlias k7journals.inovatika.dev
             DocumentRoot /var/www/k7journals.inovatika.dev
@@ -57,10 +57,10 @@ Nasledne, muzeme konfigurovat apache pro port 4000. Napr:
             RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
       </VirtualHost>
 
-Je potreba instalovat solr (http://lucene.apache.org/solr/), min verze 6.5.0  
-Kopirovat obsah adresari https://github.com/ceskaexpedice/K5Journals/tree/master/solr do solr_home adresari 
+Dále je potřeba nainstalovat solr (http://lucene.apache.org/solr/), min verze 6.5.0  
+Následně zkopírujeme obsah adresáře https://github.com/ceskaexpedice/K5Journals/tree/master/solr do adresáře solr_home 
 
-### Pridani prvniho admin uzivatele
+### Přidání prvního admin uzivatele
 V admin rozhrani solr je nutne pridat do core "users" uzivatele s administratorskymi pravy. 
 http://localhost:8983/solr/#/users/documents
 
