@@ -70,16 +70,16 @@ http://localhost:8983/solr/#/users/documents
         "username":"admin",
         "pwd":"-12d5a1dee0c00546afa8b9b85c12c0e0932bae9c76018b24"
       }
-Tímto se vytvoří uživatel s přihlašovacím jménem "admin" a heslem "admin". Toto heslo lze zmenit v administrativni rozhrani aplikace:
+Tímto se vytvoří uživatel s přihlašovacím jménem "admin" a heslem "admin". Toto heslo lze změnit v administrativním rozhraní aplikace:
 
 ![image](https://user-images.githubusercontent.com/5946836/220854391-1d0e66fc-24b7-42b4-879c-97d2bb26a796.png)
 
 
 
 ## Konfigurace
-Konfigurace aplikace se nachazi v adresari ~/.k5journals.  
-Tady lze najit nasledujici soubory:  
- config.json: soubor konfigurujici aplikace. Vychozi nastaveni:  
+Konfigurace aplikace se nachází v adresáři ~/.k5journals.  
+Zde lze najít následující soubory:  
+ config.json: soubor konfigurujici aplikace. Výchozí nastavení:  
 
       {  
         "client":{  
