@@ -31,7 +31,31 @@ Node proces se spusti z adresare, kde je instalovana tomcatova aplikace. Priklad
 
 Timto prikazem nodejs budu bezet pod portem 4000. 
 
-Nasledne, muzeme konfigurovat apache pro port 4000
+Nasledne, muzeme konfigurovat apache pro port 4000. Napr:
+
+      <VirtualHost *:80>
+            ServerAdmin petr.kudela@inovatika.cz
+            ServerName k7journals.inovatika.dev
+            ServerAlias k7journals.inovatika.dev
+            DocumentRoot /var/www/k7journals.inovatika.dev
+            ErrorLog ${APACHE_LOG_DIR}/error.log
+            CustomLog ${APACHE_LOG_DIR}/access.log combined
+      
+            <Directory /var/www/k7journals.inovatika.dev/>
+                  Options FollowSymLinks
+                  AllowOverride All
+            </Directory>
+
+            <IfModule mod_proxy.c>
+                  ProxyPass / http://127.0.0.1:4000/
+                  ProxyPassReverse / http://127.0.0.1:4000
+                  ProxyPassReverseCookiePath / /
+            </IfModule>
+    
+            RewriteEngine on
+            RewriteCond %{SERVER_NAME} =k7journals.inovatika.dev
+            RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
+      </VirtualHost>
 
 Je potreba instalovat solr (http://lucene.apache.org/solr/), min verze 6.5.0  
 Kopirovat obsah adresari https://github.com/ceskaexpedice/K5Journals/tree/master/solr do solr_home adresari 
