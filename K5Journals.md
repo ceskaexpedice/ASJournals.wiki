@@ -1,10 +1,11 @@
 
 ## Instalace
-Aplikace bezi pod tomcatem a nodejs.
+Aplikace běží pod tomcatem a nodejs.
 
 ### Tomcat:  
-Aplikace je konfigurovana aby bezela jako ROOT webapp v tomcatu. Muzeme to dosahnout 2 zpusoby: 
-   - Kopirovat obsah souboru ROOT.war v adresari webapps/ROOT tomcatu.  
+Aplikace je nakonfigurována tak, aby běžela jako ROOT webapp v tomcatu. Nasazení aplikace můžeme provést 2 způsoby: 
+   - zkopírujeme obsah souboru ROOT.war do adresáře webapps/ROOT umístěném v instalaci tomcatu
+   - stopneme tomcat, zkopírujeme soubor ROOT.war do adresáře webapps, smažeme adresář webapps/ROOT a nastartujeme znovu tomcat, soubor ROOT.war se nám automaticky rozbalí a vytvoří adresář webapps/ROOT
 
 ### Nodejs
 Aplikace je podavana jako "jednostrankova" javascriptova aplikace. Vyhledavaci portaly, jako  napr. Google, nejsou schopne indexovat spravne tyto typy stranek. Proto je nutne, aby aplikace podavala jiz predrenderovane stranky. Pomoci Angular Universal, bezicim pod nodejs dosahneme to.   
