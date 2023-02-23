@@ -78,8 +78,9 @@ Tímto se vytvoří uživatel s přihlašovacím jménem "admin" a heslem "admin
 
 ## Konfigurace
 Konfigurace aplikace se nachází v adresáři ~/.k5journals.  
-Zde lze najít následující soubory:  
- config.json: soubor konfigurujici aplikace. Výchozí nastavení:  
+Zde jsou umístěny následující soubory:
+  
+ **config.json**: soubor kde se konfiguruje aplikace. Výchozí nastavení:  
 
       {  
         "client":{  
@@ -92,14 +93,16 @@ Zde lze najít následující soubory:
                   }  
       }  
 
-   Konfiguracni soubor deli se na dve casti: klientova a serverova.  
+   Konfigurační soubor se dělí na dvě části: klienta a serveru.  
    
 
 
 ## Administrace 
 
- V konfiguracnim adresari se dynamicky vytvareji podadresare konfiguraci kazdeho casopisu. texts: tady se nachazeji editovatelne soubory aplikace:  home, o-casopisu, pro-autory, atd.
- Vyjimka je adresar "magazines", ktery ma editovatelne soubory pro sekce "o-projektu" a "kontakt" cele aplikace.
+ V konfiguračním adresáři se dynamicky vytváří podadresáře s konfigurací každého časopisu. 
+
+**texts**: zde se nachází editovatelné soubory aplikace:  home, o-casopisu, pro-autory, atd.
+ Vyjímka je adresář "magazines", který má editovatelné soubory pro sekce "o-projektu" a "kontakt".
 
 ### Journal
   Pokud se nachazite v urcitem casopisu, sekce administrace dovoluje editovat urcitou skupinou stranek. Take lze zobrazit/schovavat polozky v rozhrani.   
