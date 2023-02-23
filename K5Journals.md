@@ -105,20 +105,18 @@ Zde jsou umístěny následující soubory:
  Vyjímka je adresář "magazines", který má editovatelné soubory pro sekce "o-projektu" a "kontakt".
 
 ### Journal
-  Pokud se nachazite v urcitem casopisu, sekce administrace dovoluje editovat urcitou skupinou stranek. Take lze zobrazit/schovavat polozky v rozhrani.   
-  Pomoci tlacitka "pridat uuid" lze pridat novy rocnik. To spusti proces indexace danneho rocniku z Krameria.   
+  Pokud se nacházíte v určitém časopisu, sekce administrace dovoluje editovat určitou skupinou stránek. Také lze zobrazit/schovat položky v rozhraní.   
+  Pomocí tlačítka "přidat uuid" lze přidat nový ročník. Tato akce spustí proces indexace daného ročníku z Kraméria.   
 ![](https://github.com/ceskaexpedice/K5Journals/blob/master/wiki/admin.png)
 
 
-## Administrace seznamu casopisu.
+## Administrace seznamu časopisu
 
-Zde lze vytvorit, menit a odstranit aktivne casopisy.
+Zde je možné vytvořit, měnit a odstranit aktivní časopisy.
 
 ![](https://github.com/ceskaexpedice/K5Journals/blob/master/wiki/admin_journal.png)
 
-## Editace vydavatelu.  
+## Editace vydavatelů  
 
-Zde lze vytvorit, menit a odstranit seznam vydavatelu.
+Zde je možné vytvořit, měnit a odstranit seznam vydavatelů.
 ![](https://github.com/ceskaexpedice/K5Journals/blob/master/wiki/admin_editors.png)
-
- 
