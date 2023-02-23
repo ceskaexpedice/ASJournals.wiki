@@ -120,4 +120,5 @@ Zde je možné vytvořit, měnit a odstranit aktivní časopisy.
 ## Editace vydavatelů  
 
 Zde je možné vytvořit, měnit a odstranit seznam vydavatelů.
+
 ![](https://github.com/ceskaexpedice/K5Journals/blob/master/wiki/admin_editors.png)
