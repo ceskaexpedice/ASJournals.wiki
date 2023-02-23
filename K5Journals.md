@@ -8,9 +8,9 @@ Aplikace je nakonfigurována tak, aby běžela jako ROOT webapp v tomcatu. Nasaz
    - stopneme tomcat, zkopírujeme soubor ROOT.war do adresáře webapps, smažeme adresář webapps/ROOT a nastartujeme znovu tomcat. Soubor ROOT.war se automaticky rozbalí a vytvoří adresář webapps/ROOT
 
 ### Nodejs
-Aplikace je podavana jako "jednostrankova" javascriptova aplikace. Vyhledavaci portaly, jako  napr. Google, nejsou schopne indexovat spravne tyto typy stranek. Proto je nutne, aby aplikace podavala jiz predrenderovane stranky. Pomoci Angular Universal, bezicim pod nodejs dosahneme to.   
-Vyzkousena verze v10.19.0.
-Node proces se spusti z adresare, kde je instalovana tomcatova aplikace. Priklad konfigurace service pro nodejs:
+Aplikace je podavaná jako "jednostránková" javascriptová aplikace. Vyhledávací portály, jako  např. Google, nejsou schopné indexovat správně tyto typy stránek. Proto je nutné, aby aplikace podávala již predrenderované stránky. Pomocí knihovny Angular Universal, bežícím pod nodejs toho dosáhneme.   
+Vyzkoušena verze v10.19.0.
+Node proces se spustí z adresáře, kde je instalována tomcatová aplikace. Příklad konfigurace service pro nodejs:
 
 
       [Unit]
