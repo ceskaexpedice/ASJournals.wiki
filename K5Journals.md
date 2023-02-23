@@ -71,7 +71,7 @@ Tady lze najit nasledujici soubory:
         "server":{    
           "solr.host": "http://localhost:8983/solr/",  
           "api.point": "https://kramerius.lib.cas.cz/search/api/v5.0",  
-          **"api.point.k7": "https://kramerius-test.lib.cas.cz/search/api/client/v7.0",**
+          "api.point.k7": "https://kramerius-test.lib.cas.cz/search/api/client/v7.0",
           "img.point": "https://kramerius.lib.cas.cz/search/img",  
                   }  
       }  
