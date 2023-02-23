@@ -1,10 +1,37 @@
 
 ## Instalace
-Aplikace bezi pod tomcatem.  
+Aplikace bezi pod tomcatem a nodejs.
+
+###Tomcat:  
 Aplikace je konfigurovana aby bezela jako ROOT webapp v tomcatu. Muzeme to dosahnout 2 zpusoby: 
    - Prejmenovat soubor k5journals.war na ROOT.war a kopirovat do webapps tomcatu. 
    - Kopirovat obsah souboru k5journals.war v adresari webapps/ROOT tomcatu.  
 
+###Nodejs
+Aplikace je podavana jako "jednostrankova" javascriptova aplikace. Vyhledavaci portaly, jako  napr. Google, nejsou schopne indexovat spravne tyto typy stranek. Proto je nutne, aby aplikace podavala jiz predrenderovane stranky. Pomoci Angular Universal, bezicim pod nodejs dosahneme to.   
+Vyzkousena verze v10.19.0.
+Node proces se spusti z adresare, kde je instalovana tomcatova aplikace. Priklad konfigurace service pro nodejs:
+
+
+> > [Unit]
+> > Description=NodeJS service
+> > After=network.target
+
+> > [Service]
+> > User=k5journals
+> > Group=k5journals
+> > RestartSec=20
+> > Restart=always
+
+> > WorkingDirectory=/opt/tomcat/apache-tomcat-9.0.54/webapps/ROOT/
+> > ExecStart=node server/main.js http://localhost:8080/ > node.log 2> node_err.log
+
+> > [Install]
+> > WantedBy=multi-user.target
+
+Timto prikazem nodejs budu bezet pod portem 4000. 
+
+Nasledne, muzeme konfigurovat apache pro port 4000
 
 Je potreba instalovat solr (http://lucene.apache.org/solr/), min verze 6.5.0  
 Kopirovat obsah adresari https://github.com/ceskaexpedice/K5Journals/tree/master/solr do solr_home adresari 
@@ -20,6 +47,7 @@ Tady lze najit nasledujici soubory:
         "server":{    
           "solr.host": "http://localhost:8983/solr/",  
           "api.point": "https://kramerius.lib.cas.cz/search/api/v5.0",  
+          **"api.point.k7": "https://kramerius-test.lib.cas.cz/search/api/client/v7.0",**
           "img.point": "https://kramerius.lib.cas.cz/search/img",  
                   }  
       }  
