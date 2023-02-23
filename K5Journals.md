@@ -2,12 +2,12 @@
 ## Instalace
 Aplikace bezi pod tomcatem a nodejs.
 
-###Tomcat:  
+### Tomcat:  
 Aplikace je konfigurovana aby bezela jako ROOT webapp v tomcatu. Muzeme to dosahnout 2 zpusoby: 
    - Prejmenovat soubor k5journals.war na ROOT.war a kopirovat do webapps tomcatu. 
    - Kopirovat obsah souboru k5journals.war v adresari webapps/ROOT tomcatu.  
 
-###Nodejs
+### Nodejs
 Aplikace je podavana jako "jednostrankova" javascriptova aplikace. Vyhledavaci portaly, jako  napr. Google, nejsou schopne indexovat spravne tyto typy stranek. Proto je nutne, aby aplikace podavala jiz predrenderovane stranky. Pomoci Angular Universal, bezicim pod nodejs dosahneme to.   
 Vyzkousena verze v10.19.0.
 Node proces se spusti z adresare, kde je instalovana tomcatova aplikace. Priklad konfigurace service pro nodejs:
