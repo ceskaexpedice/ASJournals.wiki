@@ -60,6 +60,22 @@ Nasledne, muzeme konfigurovat apache pro port 4000. Napr:
 Je potreba instalovat solr (http://lucene.apache.org/solr/), min verze 6.5.0  
 Kopirovat obsah adresari https://github.com/ceskaexpedice/K5Journals/tree/master/solr do solr_home adresari 
 
+### Pridani prvniho admin uzivatele
+V admin rozhrani solr je nutne pridat do core "users" uzivatele s administratorskymi pravy. 
+http://localhost:8983/solr/#/users/documents
+
+      {
+        "name":"Administrator",
+        "isAdmin":true,
+        "username":"admin",
+        "pwd":"-12d5a1dee0c00546afa8b9b85c12c0e0932bae9c76018b24"
+      }
+Timto vytvari se uzivatel s prihlasovacim jmenem "admin" a heslem "admin". Toto heslo lze zmenit v administrativni rozhrani aplikace:
+
+![image](https://user-images.githubusercontent.com/5946836/220854391-1d0e66fc-24b7-42b4-879c-97d2bb26a796.png)
+
+
+
 ## Konfigurace
 Konfigurace aplikace se nachazi v adresari ~/.k5journals.  
 Tady lze najit nasledujici soubory:  
@@ -78,16 +94,6 @@ Tady lze najit nasledujici soubory:
 
    Konfiguracni soubor deli se na dve casti: klientova a serverova.  
    
-
-  users.json: konfigurace uzivatelu a jejich roli. pwd je heslo pro danneho uzivateli. "ctx" definuje na jake casopisy ma pravo editovat. Pokud ctx je admin, uzivatel ma prava editovat vsechno, vcetne seznam casopisu. 
-  Priklad: 
-
-     {
-       "test": {"pwd": "test", "ctx": "kad"},
-       "a": {"pwd": "a", "ctx": "vav,kad"},
-       "b": {"pwd": "b", "ctx": "admin"}
-     }
-
 
 
 ## Administrace 
