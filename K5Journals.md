@@ -60,8 +60,8 @@ Konfigurace Apache Virtual Host pro port 80 vypadá např. takto:
 Dále je potřeba nainstalovat solr (http://lucene.apache.org/solr/), min verze 6.5.0  
 Následně zkopírujeme obsah adresáře https://github.com/ceskaexpedice/K5Journals/tree/master/solr do adresáře solr_home 
 
-### Přidání prvního admin uzivatele
-V admin rozhrani solr je nutne pridat do core "users" uzivatele s administratorskymi pravy. 
+### Přidání prvního admin uživatele
+V admin rozhraní solr je nutné přidat do core "users" uživatele s administratorskými právy. 
 http://localhost:8983/solr/#/users/documents
 
       {
@@ -70,7 +70,7 @@ http://localhost:8983/solr/#/users/documents
         "username":"admin",
         "pwd":"-12d5a1dee0c00546afa8b9b85c12c0e0932bae9c76018b24"
       }
-Timto vytvari se uzivatel s prihlasovacim jmenem "admin" a heslem "admin". Toto heslo lze zmenit v administrativni rozhrani aplikace:
+Tímto se vytvoří uživatel s přihlašovacím jménem "admin" a heslem "admin". Toto heslo lze zmenit v administrativni rozhrani aplikace:
 
 ![image](https://user-images.githubusercontent.com/5946836/220854391-1d0e66fc-24b7-42b4-879c-97d2bb26a796.png)
 
