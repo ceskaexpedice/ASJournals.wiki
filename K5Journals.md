@@ -13,21 +13,21 @@ Vyzkousena verze v10.19.0.
 Node proces se spusti z adresare, kde je instalovana tomcatova aplikace. Priklad konfigurace service pro nodejs:
 
 
-> > [Unit]
-> > Description=NodeJS service
-> > After=network.target
-
-> > [Service]
-> > User=k5journals
-> > Group=k5journals
-> > RestartSec=20
-> > Restart=always
-
-> > WorkingDirectory=/opt/tomcat/apache-tomcat-9.0.54/webapps/ROOT/
-> > ExecStart=node server/main.js http://localhost:8080/ > node.log 2> node_err.log
-
-> > [Install]
-> > WantedBy=multi-user.target
+      [Unit]
+      Description=NodeJS service
+      After=network.target
+      
+      [Service]
+      User=k5journals
+      Group=k5journals
+      RestartSec=20
+      Restart=always
+      
+      WorkingDirectory=/opt/tomcat/apache-tomcat-9.0.54/webapps/ROOT/
+      ExecStart=node server/main.js http://localhost:8080/ > node.log 2> node_err.log
+      
+      [Install]
+      WantedBy=multi-user.target
 
 Timto prikazem nodejs budu bezet pod portem 4000. 
 
