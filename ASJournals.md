@@ -87,10 +87,17 @@ Zde jsou umístěny následující soubory:
         "client":{  
          },  
         "server":{    
-          "solr.host": "http://localhost:8983/solr/",  
-          "api.point": "https://kramerius.lib.cas.cz/search/api/v5.0",  
-          "api.point.k7": "https://kramerius-test.lib.cas.cz/search/api/client/v7.0",
-          "img.point": "https://kramerius.lib.cas.cz/search/img",  
+          "solr.host": "http://localhost:8983/solr/",
+          "krameriusUrl": "https://kramerius.lib.cas.cz",
+          "api.point": "http://localhost/search/api/v5.0",
+          "api.point.k7": "https://kramerius.lib.cas.cz/search/api/client/v7.0",
+          "img.point": "http://localhost/search/img",
+          "langsMap": {
+            "cs": "cze",
+            "de": "ger",
+            "en": "eng"
+         }, 
+         "citation_server": "https://citace.ceskadigitalniknihovna.cz/api/v1?format=html&lang=cs&url="
                   }  
       }  
 
