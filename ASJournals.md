@@ -78,7 +78,7 @@ Tímto se vytvoří uživatel s přihlašovacím jménem "admin" a heslem "admin
 
 
 ## Konfigurace
-Konfigurace aplikace se nachází v adresáři ~/.k5journals.  
+Konfigurace aplikace se nachází v adresáři ~/.asjournals.  
 Zde jsou umístěny následující soubory:
   
  **config.json**: soubor kde se konfiguruje aplikace. Výchozí nastavení:  
