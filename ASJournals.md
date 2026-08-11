@@ -96,9 +96,9 @@ Zde jsou umístěny následující soubory:
             "cs": "cze",
             "de": "ger",
             "en": "eng"
-         }, 
-         "citation_server": "https://citace.ceskadigitalniknihovna.cz/api/v1?format=html&lang=cs&url="
-                  }  
+          }, 
+          "citation_server": "https://citace.ceskadigitalniknihovna.cz/api/v1?format=html&lang=cs&url="
+        }  
       }  
 
    Konfigurační soubor se dělí na dvě části: klienta a serveru.  
